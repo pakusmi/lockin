@@ -1,0 +1,5 @@
+{
+  "name": "Aashia Clinic",
+  "description": "Professional healthcare services at Aashia Clinic, Karachi. Book appointments via WhatsApp and manage your health records.",
+  "requestFramePermissions": ["geolocation"]
+}
